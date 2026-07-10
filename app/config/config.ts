@@ -1,0 +1,1 @@
+export const BACKEND_URL= "https://to-dos-api.softclub.tj/api/categories"
